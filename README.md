@@ -1,2 +1,2 @@
 # .github.io
-My personal website
+https://hemanths-curiosity-compass.super.site/
